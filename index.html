@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Emmanuel Silas Kelechi | App Developer</title>
-<meta name="description" content="App developer building fast, polished products. Creator of Fintivo, a smart savings app.">
-<link rel="stylesheet" href="styles.css?v=2">
+<title>Emmanuel Silas Kelechi | Video Editor</title>
+<meta name="description" content="Video editor for short-form and cinematic content. Hooks, pacing, sound and color built to hold attention.">
+<link rel="stylesheet" href="styles.css?v=3">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -14,8 +14,9 @@
   <div class="container nav-inner">
     <a href="#home" class="logo">EK<span>.</span></a>
     <nav>
-      <a href="#work">Work</a>
-      <a href="#skills">Skills</a>
+      <a href="#reel">Showreel</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
       <a href="#contact" class="nav-cta">Hire me</a>
     </nav>
   </div>
@@ -23,99 +24,89 @@
 
 <section class="hero" id="home">
   <div class="container hero-layout">
-    <div class="hero-content">
-      <p class="eyebrow"><span class="dot"></span> Available for work</p>
-      <h1>I don't just write code.<br>I ship <span class="grad" id="typed">real products</span><span class="cursor">_</span></h1>
-      <p class="lead">I'm Emmanuel, an app developer from Lagos. I take an idea from blank screen to a live product people can use. Fintivo is the proof: designed, built and launched by me, start to finish.</p>
+    <div>
+      <p class="eyebrow"><span class="dot"></span> Booking new projects</p>
+      <h1>I edit videos people<br>can't <span class="grad" id="typed">scroll past</span><span class="cursor">_</span></h1>
+      <p class="lead">I'm Emmanuel, a video editor from Lagos. I turn raw footage into sharp, high-retention content: strong hooks, tight pacing, clean sound and cinematic color.</p>
       <div class="cta">
-        <a href="https://fintivo.com.ng" target="_blank" rel="noopener" class="btn btn-primary">View Fintivo Live</a>
-        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        <a href="#reel" class="btn btn-primary">Watch Showreel</a>
+        <a href="#contact" class="btn btn-secondary">Get a Quote</a>
       </div>
       <div class="stats">
-        <div><strong>Live</strong><span>In production today</span></div>
-        <div><strong>Solo-built</strong><span>Concept to launch</span></div>
-        <div><strong>Remote-ready</strong><span>Worldwide</span></div>
+        <div><strong>3</strong><span>Signature styles</span></div>
+        <div><strong>Short-form</strong><span>to cinematic</span></div>
+        <div><strong>Remote</strong><span>Worldwide</span></div>
       </div>
     </div>
-    <div class="hero-photo">
-      <div class="ring"><img src="assets/headshot.jpg" alt="Emmanuel Silas Kelechi" width="264" height="264" style="width:100%;height:100%;object-fit:cover;border-radius:50%"></div>
+    <div class="hero-photo"><div class="ring"><img src="assets/headshot.jpg" alt="Emmanuel Silas Kelechi" width="264" height="264"></div></div>
+  </div>
+</section>
+
+<section id="reel">
+  <div class="container">
+    <span class="tag">01 / Showreel</span>
+    <h2>Pick a style. Press play.</h2>
+    <div class="theater">
+      <div class="player" id="player"></div>
+      <div class="selector" id="selector" role="tablist"></div>
+      <div class="meta" id="meta"></div>
+      <div class="arrows">
+        <button id="prev" aria-label="Previous project">&larr; Prev</button>
+        <span id="count">1 / 3</span>
+        <button id="next" aria-label="Next project">Next &rarr;</button>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="work">
+<section id="services">
   <div class="container">
-    <span class="tag">01 / The Work</span>
-    <h2>One product. Built properly.</h2>
-
-    <article class="featured">
-      <div class="featured-text">
-        <span class="pill">Live · Fintech</span>
-        <h3>Fintivo</h3>
-        <p class="sub">Smart savings. Built for you.</p>
-        <p>A savings app that helps people build better money habits. I owned every layer myself: product thinking, interface design, development, and launch as an installable app. It's not a mockup or a tutorial clone. It's live, with its own domain, and anyone can open it right now.</p>
-        <ul class="chips">
-          <li>Mobile-first</li><li>Installable PWA</li><li>Fintech</li><li>Product design</li>
-        </ul>
-        <a href="https://fintivo.com.ng" target="_blank" rel="noopener" class="btn btn-primary">Open Fintivo &rarr;</a>
-      </div>
-      <div class="featured-visual">
-        <div class="phone">
-          <div class="notch"></div>
-          <div class="screen">
-            <p class="s-small">Total savings</p>
-            <p class="s-big">₦250,000</p>
-            <div class="s-bar"><i></i></div>
-            <p class="s-small">Goal progress · 68%</p>
-            <div class="s-row"><b>Rent fund</b><span>+₦20,000</span></div>
-            <div class="s-row"><b>Emergency</b><span>+₦15,000</span></div>
-          </div>
-        </div>
-      </div>
-    </article>
-    <div class="grid three">
-      <div class="card"><span class="pill">The Problem</span><h3>Saving is hard</h3><p>Most people want to save but lack a simple, motivating way to do it.</p></div>
-      <div class="card"><span class="pill">The Build</span><h3>Simple by design</h3><p>A clean, mobile-first experience that is fast, clear, and easy to trust.</p></div>
-      <div class="card"><span class="pill">The Result</span><h3>Live and usable</h3><p>Shipped, hosted and installable on a phone, ready for real users.</p></div>
+    <span class="tag">02 / Services</span>
+    <h2>What I bring to your timeline</h2>
+    <div class="grid">
+      <div class="card"><i>01</i><h3>Retention Editing</h3><p>Hooks and pacing designed to keep viewers watching to the last second.</p></div>
+      <div class="card"><i>02</i><h3>Sound Design</h3><p>Layered audio, clean mixing and impact that makes every cut land.</p></div>
+      <div class="card"><i>03</i><h3>Kinetic Typography</h3><p>On-screen text that is readable, timed and visually on brand.</p></div>
+      <div class="card"><i>04</i><h3>Color Workflows</h3><p>Consistent, cinematic color that gives your footage a premium look.</p></div>
+      <div class="card"><i>05</i><h3>Multi-Cam Editing</h3><p>Smooth switching and sync across multiple angles and sources.</p></div>
+      <div class="card"><i>06</i><h3>Short-Form Packages</h3><p>Vertical content built for Shorts, Reels and TikTok.</p></div>
     </div>
   </div>
 </section>
 
-<section id="skills">
+<section id="process">
   <div class="container">
-    <span class="tag">02 / Approach</span>
-    <h2>How I work</h2>
-    <div class="grid three">
-      <div class="card"><h3>I own the whole thing</h3><p>Design, code and launch. You get one person who sees the product end to end.</p></div>
-      <div class="card"><h3>I finish what I start</h3><p>Fintivo isn't a draft. It's deployed, polished and live, and that's how I deliver.</p></div>
-      <div class="card"><h3>I build for users</h3><p>Fast, clear and simple, so people understand the product in seconds.</p></div>
+    <span class="tag">03 / Process</span>
+    <h2>Simple. Fast. Clear.</h2>
+    <div class="steps">
+      <div><b>1</b><h3>Brief</h3><p>You share footage and goals.</p></div>
+      <div><b>2</b><h3>Rough Cut</h3><p>I build structure and pacing.</p></div>
+      <div><b>3</b><h3>Polish</h3><p>Sound, color, text, final touches.</p></div>
+      <div><b>4</b><h3>Deliver</h3><p>Final files, plus revisions if needed.</p></div>
     </div>
-    <ul class="chips big">
-      <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PWA</li><li>Responsive Design</li><li>REST APIs</li><li>Git</li>
-    </ul>
   </div>
 </section>
 
 <section id="contact">
   <div class="container contact-layout">
     <div>
-      <span class="tag">03 / Contact</span>
-      <h2>Let's build your next product.</h2>
-      <p class="lead">Hiring, or got an idea that needs to ship? Send a message and I'll reply fast.</p>
+      <span class="tag">04 / Contact</span>
+      <h2>Let's make your footage hit harder.</h2>
+      <p class="lead">Tell me about your project and timeline. I reply fast.</p>
       <p class="info"><span>Email</span><a href="mailto:emmaabusinesss@gmail.com">emmaabusinesss@gmail.com</a></p>
-      <p class="info"><span>Location</span>Lagos, Nigeria · Open to remote</p>
+      <p class="info"><span>Location</span>Lagos, Nigeria · Remote worldwide</p>
     </div>
     <form id="contactForm" class="form">
       <label>Name<input type="text" id="name" required placeholder="Your name"></label>
       <label>Email<input type="email" id="email" required placeholder="name@company.com"></label>
-      <label>Message<textarea id="message" rows="4" required placeholder="Tell me about the role or project..."></textarea></label>
-      <button type="submit" class="btn btn-primary">Send Message</button>
+      <label>Project details<textarea id="message" rows="4" required placeholder="Footage type, goals, delivery date..."></textarea></label>
+      <button type="submit" class="btn btn-primary">Send Request</button>
     </form>
   </div>
 </section>
 
-<footer><div class="container"><p>&copy; 2026 Emmanuel Silas Kelechi. Built with care.</p></div></footer>
+<footer><div class="container"><p>&copy; 2026 Emmanuel Silas Kelechi. Precision post-production.</p></div></footer>
 <div class="toast" id="toast">Opening your email app...</div>
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
